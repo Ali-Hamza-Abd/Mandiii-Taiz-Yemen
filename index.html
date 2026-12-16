@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم مندي تعزّ اليمن</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand"><img src="logo.jpg" alt="شعار مندي تعز اليمن" class="nav-logo"><span>مندي تعزّ اليمن</span></div>
+    <nav>
+      <button class="nav-btn active" data-page="home" onclick="showPage('home')">الرئيسية</button>
+      <button class="nav-btn" data-page="about" onclick="showPage('about')">من نحن</button>
+      <button class="nav-btn" data-page="booking" onclick="showPage('booking')">طريقة الحجز</button>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="page active">
+      <div class="hero">
+        <img src="logo.jpg" alt="شعار مندي تعز اليمن" class="hero-logo">
+        <h1>أهلاً بكم في مطعم مندي تعزّ اليمن</h1>
+        <p>أصالة المذاق اليمني وكرم الضيافة العراقية في قلب بابل</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('booking')">انتقل إلى طريقة الحجز</button>
+          <a href="tel:07766902208" class="btn-outline">اتصل الآن: 07766902208</a>
+        </div>
+      </div>
+      <h2 class="section-title">قائمة الطعام (المنيو)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>مندي لحم غنم يمني</h3>
+          <p>لحم غنم طازج مطهو على الفحم ببهارات تعز مع رز بسمتي.</p>
+          <span class="price">18,000 د.ع</span>
+        </div>
+        <div class="card">
+          <h3>مندي دجاج مدخّن</h3>
+          <p>نصف دجاجة متبّلة بالزعفران ومطهوة بحفرة المندي.</p>
+          <span class="price">8,000 د.ع</span>
+        </div>
+        <div class="card">
+          <h3>مظبي دجاج على الحجر</h3>
+          <p>دجاج مشوي على الحجر الساخن يقدم مع صلصة السحاوق.</p>
+          <span class="price">9,000 د.ع</span>
+        </div>
+        <div class="card">
+          <h3>حنيذ لحم تعزي</h3>
+          <p>قطع لحم طرية مطهوة ببطء مع الأعشاب اليمنية الخاصة.</p>
+          <span class="price">20,000 د.ع</span>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="page">
+      <div class="box">
+        <h2 class="section-title">من نحن</h2>
+        <p>يُعد مطعم <strong>مندي تعزّ اليمن</strong> وجهة مميزة لعشاق الأكلات اليمنية الأصيلة في محافظة بابل، حيث نجمع بين وصفات مدينة تعز التراثية وجودة اللحوم العراقية الطازجة في أجواء عائلية مريحة.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>الموقع</h3><p>بابل - قضاء المدحتية (الحمزة الغربي) - الشارع العام</p></div>
+        <div class="card"><h3>أوقات العمل</h3><p>يومياً من الساعة 11:00 صباحاً حتى 12:00 منتصف الليل</p></div>
+        <div class="card"><h3>أرقام الحجز والاستفسار</h3><p><a href="tel:07766902208">07766902208</a> | <a href="tel:07862622679">07862622679</a></p></div>
+      </div>
+    </section>
+    <section id="booking" class="page">
+      <h2 class="section-title">طريقة الحجز</h2>
+      <div class="grid">
+        <div class="card"><h3>1. املأ البيانات</h3><p>أدخل اسمك ورقم موبايلك وتاريخ الحضور.</p></div>
+        <div class="card"><h3>2. أرسل الطلب</h3><p>اضغط على زر تأكيد الحجز لاستلام رقم حجزك فوراً.</p></div>
+        <div class="card"><h3>3. الحجز الهاتفي</h3><p><a href="tel:07766902208">07766902208</a><br><a href="tel:07862622679">07862622679</a></p></div>
+      </div>
+      <form id="bookingForm" class="box form">
+        <input type="text" id="name" placeholder="الاسم الكامل" required>
+        <input type="tel" id="phone" placeholder="رقم الموبايل (مثال: 077...)" required>
+        <input type="number" id="guests" placeholder="عدد الأشخاص" min="1" max="30" required>
+        <input type="datetime-local" id="date" required>
+        <button type="submit" class="btn-primary">تأكيد الحجز</button>
+      </form>
+      <div id="confirmBox" class="confirm hidden"></div>
+    </section>
+  </main>
+  <footer><p>مطعم مندي تعزّ اليمن © 2026 | بابل - المدحتية | 07766902208 - 07862622679</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
