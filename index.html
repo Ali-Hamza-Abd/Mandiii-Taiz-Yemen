@@ -9,24 +9,18 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-
   <header class="navbar">
-    <div class="brand">
-      <img src="logo.svg" alt="شعار مطعم مندي تعز اليمن" class="nav-logo">
-      <span>مندي تعزّ اليمن</span>
-    </div>
+    <div class="brand"><img src="logo.svg" alt="شعار مندي تعز اليمن" class="nav-logo"><span>مندي تعزّ اليمن</span></div>
     <nav>
       <button type="button" class="nav-btn active" data-page="home" onclick="showPage('home')">الرئيسية</button>
       <button type="button" class="nav-btn" data-page="about" onclick="showPage('about')">من نحن</button>
       <button type="button" class="nav-btn" data-page="booking" onclick="showPage('booking')">طريقة الحجز</button>
     </nav>
   </header>
-
   <main>
-    <!-- الصفحة الرئيسية -->
     <section id="home" class="page active">
       <div class="hero">
-        <img src="logo.svg" alt="شعار مطعم مندي تعز اليمن" class="hero-logo">
+        <img src="logo.svg" alt="شعار مندي تعز اليمن" class="hero-logo">
         <h1>أهلاً بكم في مطعم مندي تعزّ اليمن</h1>
         <p>أصالة المذاق اليمني وكرم الضيافة العراقية في قلب بابل</p>
         <div class="hero-actions">
@@ -34,150 +28,62 @@
           <a href="tel:07766902208" class="btn-outline">اتصل الآن: 07766902208</a>
         </div>
       </div>
-
       <h2 class="section-title">قائمة الطعام (المنيو)</h2>
       <div class="grid">
-        <div class="card">
-          <h3>مندي لحم غنم يمني</h3>
-          <p>لحم غنم طازج مطهو على الفحم ببهارات تعز مع رز بسمتي.</p>
-          <span class="price">18,000 د.ع</span>
-        </div>
-        <div class="card">
-          <h3>مندي دجاج مدخّن</h3>
-          <p>نصف دجاجة متبّلة بالزعفران ومطهوة بحفرة المندي.</p>
-          <span class="price">8,000 د.ع</span>
-        </div>
-        <div class="card">
-          <h3>مظبي دجاج على الحجر</h3>
-          <p>دجاج مشوي على الحجر الساخن يقدم مع صلصة السحاوق.</p>
-          <span class="price">9,000 د.ع</span>
-        </div>
-        <div class="card">
-          <h3>حنيذ لحم تعزي</h3>
-          <p>قطع لحم طرية مطهوة ببطء مع الأعشاب اليمنية الخاصة.</p>
-          <span class="price">20,000 د.ع</span>
-        </div>
+        <div class="card"><h3>مندي لحم غنم يمني</h3><p>لحم غنم طازج مطهو على الفحم ببهارات تعز مع رز بسمتي.</p><span class="price">18,000 د.ع</span></div>
+        <div class="card"><h3>مندي دجاج مدخّن</h3><p>نصف دجاجة متبّلة بالزعفران ومطهوة بحفرة المندي.</p><span class="price">8,000 د.ع</span></div>
+        <div class="card"><h3>مظبي دجاج على الحجر</h3><p>دجاج مشوي على الحجر الساخن يقدم مع صلصة السحاوق.</p><span class="price">9,000 د.ع</span></div>
+        <div class="card"><h3>حنيذ لحم تعزي</h3><p>قطع لحم طرية مطهوة ببطء مع الأعشاب اليمنية الخاصة.</p><span class="price">20,000 د.ع</span></div>
       </div>
-
       <h2 class="section-title">جدول صواني العوائل</h2>
       <div class="box">
         <table class="menu-table">
-          <thead>
-            <tr>
-              <th>الصينية</th>
-              <th>عدد الأشخاص</th>
-              <th>المحتويات</th>
-              <th>السعر</th>
-            </tr>
-          </thead>
+          <thead><tr><th>الصينية</th><th>الأشخاص</th><th>المحتويات</th><th>السعر</th></tr></thead>
           <tbody>
-            <tr>
-              <td>صينية العائلة الصغيرة</td>
-              <td>4 أشخاص</td>
-              <td>دجاجتين مندي + رز + مرق + سحاوق</td>
-              <td>30,000 د.ع</td>
-            </tr>
-            <tr>
-              <td>صينية الضيافة الملكية</td>
-              <td>6 أشخاص</td>
-              <td>مندي لحم + دجاج مظبي + رز + مقبلات</td>
-              <td>65,000 د.ع</td>
-            </tr>
-            <tr>
-              <td colspan="4" class="table-note">جميع الصواني تُقدّم مع الشوربة اليمنية والخبز الحار مجاناً.</td>
-            </tr>
+            <tr><td>صينية العائلة الصغيرة</td><td>4 أشخاص</td><td>دجاجتين مندي + رز + مرق + سحاوق</td><td>30,000 د.ع</td></tr>
+            <tr><td>صينية الضيافة الملكية</td><td>6 أشخاص</td><td>مندي لحم + دجاج مظبي + رز + مقبلات</td><td>65,000 د.ع</td></tr>
+            <tr><td colspan="4" class="table-note">جميع الصواني تُقدّم مع الشوربة اليمنية والخبز الحار مجاناً.</td></tr>
           </tbody>
         </table>
       </div>
     </section>
-
-    <!-- صفحة من نحن -->
     <section id="about" class="page">
       <div class="box">
         <h2 class="section-title">من نحن</h2>
-        <p>يُعد مطعم <strong>مندي تعزّ اليمن</strong> وجهة مميزة لعشاق الأكلات اليمنية الأصيلة في محافظة بابل، حيث نجمع بين وصفات مدينة تعز التراثية وجودة اللحوم العراقية الطازجة في أجواء عائلية مريحة.</p>
+        <p>يُعد مطعم <strong>مندي تعزّ اليمن</strong> وجهة مميزة لعشاق الأكلات اليمنية الأصيلة في محافظة بابل، حيث نجمع بين وصفات مدينة تعز التراثية وجودة اللحوم العراقية الطازجة.</p>
         <h3 class="sub-title">لماذا يختارنا الزبائن؟</h3>
-        <ul class="features-list">
+        <ul class="list">
           <li>لحوم غنم عراقية طازجة يومياً وبهارات يمنية أصلية.</li>
           <li>صالة عوائل مريحة ومستقلة وصالة خاصة للشباب.</li>
           <li>خدمة تجهيز الولائم والمناسبات والتوصيل السريع.</li>
         </ul>
       </div>
-
       <div class="grid">
-        <div class="card">
-          <h3>الموقع</h3>
-          <p>بابل - قضاء المدحتية (الحمزة الغربي) - الشارع العام</p>
-        </div>
-        <div class="card">
-          <h3>أوقات العمل</h3>
-          <p>يومياً من الساعة 11:00 صباحاً حتى 12:00 منتصف الليل</p>
-        </div>
-        <div class="card">
-          <h3>أرقام الحجز والاستفسار</h3>
-          <p>
-            <a href="tel:07766902208">07766902208</a> |
-            <a href="tel:07862622679">07862622679</a>
-          </p>
-        </div>
+        <div class="card"><h3>الموقع</h3><p>بابل - قضاء المدحتية (الحمزة الغربي) - الشارع العام</p></div>
+        <div class="card"><h3>أوقات العمل</h3><p>يومياً من الساعة 11:00 صباحاً حتى 12:00 منتصف الليل</p></div>
+        <div class="card"><h3>أرقام الحجز</h3><p><a href="tel:07766902208">07766902208</a> | <a href="tel:07862622679">07862622679</a></p></div>
       </div>
     </section>
-
-    <!-- صفحة طريقة الحجز -->
     <section id="booking" class="page">
       <h2 class="section-title">طريقة الحجز</h2>
       <div class="box">
-        <ol class="steps-list">
-          <li>املأ بياناتك في النموذج أدناه (الاسم، رقم الهاتف، عدد الأشخاص، والموعد).</li>
-          <li>اضغط على زر <strong>تأكيد الحجز</strong> لاستلام رقم حجزك فوراً.</li>
-          <li>للحجز الهاتفي المباشر اتصل على: <a href="tel:07766902208">07766902208</a> أو <a href="tel:07862622679">07862622679</a>.</li>
+        <ol class="list">
+          <li>املأ بياناتك في النموذج أدناه (الاسم، الهاتف، العدد، والموعد).</li>
+          <li>اضغط على <strong>تأكيد الحجز</strong> لاستلام رقم حجزك فوراً.</li>
+          <li>للحجز الهاتفي: <a href="tel:07766902208">07766902208</a> - <a href="tel:07862622679">07862622679</a></li>
         </ol>
       </div>
-
       <form id="bookingForm" class="box form">
-        <div class="form-group">
-          <label for="name">الاسم الكامل:</label>
-          <input type="text" id="name" name="name" placeholder="مثال: علي حسين" required>
-        </div>
-
-        <div class="form-group">
-          <label for="phone">رقم الموبايل:</label>
-          <input type="tel" id="phone" name="phone" placeholder="مثال: 07701234567" required>
-        </div>
-
-        <div class="form-group">
-          <label for="guests">عدد الأشخاص:</label>
-          <input type="number" id="guests" name="guests" min="1" max="30" value="2" required>
-        </div>
-
-        <div class="form-group">
-          <label for="seating">نوع الصالة:</label>
-          <select id="seating" name="seating" required>
-            <option value="صالة عوائل">صالة عوائل</option>
-            <option value="صالة شباب">صالة شباب</option>
-            <option value="طلب سفري">طلب سفري</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="date">تاريخ ووقت الحضور:</label>
-          <input type="datetime-local" id="date" name="date" required>
-        </div>
-
+        <div class="form-group"><label for="name">الاسم الكامل:</label><input type="text" id="name" name="name" placeholder="مثال: علي حسين" required></div>
+        <div class="form-group"><label for="phone">رقم الموبايل:</label><input type="tel" id="phone" name="phone" placeholder="مثال: 07701234567" required></div>
+        <div class="form-group"><label for="guests">عدد الأشخاص:</label><input type="number" id="guests" name="guests" min="1" max="30" value="2" required></div>
+        <div class="form-group"><label for="seating">نوع الصالة:</label><select id="seating" name="seating"><option value="صالة عوائل">صالة عوائل</option><option value="صالة شباب">صالة شباب</option><option value="طلب سفري">طلب سفري</option></select></div>
+        <div class="form-group"><label for="date">تاريخ ووقت الحضور:</label><input type="datetime-local" id="date" name="date" required></div>
         <button type="submit" class="btn-primary">تأكيد الحجز</button>
       </form>
-
-      <div id="confirmBox" class="confirm hidden">
-        <h3 id="confirmTitle"></h3>
-        <p id="confirmDetails"></p>
-        <p id="confirmContact"></p>
-      </div>
+      <div id="confirmBox" class="confirm hidden"><h3 id="confirmTitle"></h3><p id="confirmDetails"></p><p id="confirmContact"></p></div>
     </section>
   </main>
-
-  <footer>
-    <p>مطعم مندي تعزّ اليمن &copy; 2026 | بابل - المدحتية | 07766902208 - 07862622679</p>
-  </footer>
-
+  <footer><p>مطعم مندي تعزّ اليمن &copy; 2026 | بابل - المدحتية | 07766902208 - 07862622679</p></footer>
 </body>
 </html>

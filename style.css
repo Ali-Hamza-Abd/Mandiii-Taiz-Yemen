@@ -1,18 +1,5 @@
-/* تصحيح المحدد العام وتطبيق Box Model (المحاضرة 5) */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Cairo', sans-serif;
-}
-
-body {
-  background-color: #F5F9FA;
-  color: #1F2D33;
-  line-height: 1.7;
-}
-
-/* الشريط العلوي باستخدام Flexbox والتموضع الثابت (المحاضرة 5 و6) */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
+body { background-color: #F5F9FA; color: #1F2D33; line-height: 1.7; }
 .navbar {
   background-color: #1589A1;
   color: #FFFFFF;
@@ -27,28 +14,9 @@ body {
   z-index: 100;
   border-bottom: 3px solid #F28D35;
 }
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 1.2rem;
-  font-weight: 800;
-}
-
-.nav-logo {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border: 2px solid #F28D35;
-  background-color: #FFFFFF;
-}
-
-nav {
-  display: flex;
-  gap: 8px;
-}
-
+.brand { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 800; }
+.nav-logo { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #F28D35; background-color: #FFFFFF; }
+nav { display: flex; gap: 8px; }
 .nav-btn {
   background-color: transparent;
   color: #FFFFFF;
@@ -59,29 +27,10 @@ nav {
   font-size: 1rem;
   font-weight: 700;
 }
-
-.nav-btn:hover,
-.nav-btn.active {
-  background-color: #F28D35;
-}
-
-/* المحتوى الرئيسي وإخفاء/إظهار الصفحات */
-main {
-  max-width: 1050px;
-  margin: 30px auto;
-  padding: 0 20px;
-  min-height: 75vh;
-}
-
-.page {
-  display: none;
-}
-
-.page.active {
-  display: block;
-}
-
-/* القسم الترحيبي */
+.nav-btn:hover, .nav-btn.active { background-color: #F28D35; }
+main { max-width: 1050px; margin: 30px auto; padding: 0 20px; min-height: 75vh; }
+.page, .hidden { display: none; }
+.page.active { display: block; }
 .hero {
   background-color: #0E6375;
   color: #FFFFFF;
@@ -91,31 +40,10 @@ main {
   margin-bottom: 35px;
   border-bottom: 5px solid #F28D35;
 }
-
-.hero-logo {
-  width: 130px;
-  height: 130px;
-  border-radius: 50%;
-  border: 4px solid #F28D35;
-  background-color: #FFFFFF;
-  margin-bottom: 12px;
-}
-
-.hero h1 {
-  font-size: 2rem;
-  margin-bottom: 8px;
-}
-
-.hero-actions {
-  margin-top: 20px;
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.btn-primary,
-.btn-outline {
+.hero-logo { width: 130px; height: 130px; border-radius: 50%; border: 4px solid #F28D35; background-color: #FFFFFF; margin-bottom: 12px; }
+.hero h1 { font-size: 2rem; margin-bottom: 8px; }
+.hero-actions { margin-top: 20px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.btn-primary, .btn-outline {
   padding: 10px 24px;
   border-radius: 30px;
   font-weight: 700;
@@ -124,185 +52,37 @@ main {
   font-size: 1rem;
   border: 2px solid #F28D35;
 }
-
-.btn-primary {
-  background-color: #F28D35;
-  color: #FFFFFF;
-}
-
-.btn-primary:hover {
-  background-color: #D96B0B;
-}
-
-.btn-outline {
-  background-color: transparent;
-  color: #FFFFFF;
-}
-
-.btn-outline:hover {
-  background-color: #F28D35;
-}
-
-/* العناوين والشبكة باستخدام CSS Grid (المحاضرة 6) */
-.section-title {
-  text-align: center;
-  color: #0E6375;
-  font-size: 1.7rem;
-  margin-bottom: 20px;
-}
-
-.sub-title {
-  color: #1589A1;
-  margin-top: 15px;
-  margin-bottom: 8px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 18px;
-  margin-bottom: 25px;
-}
-
-.card,
-.box {
+.btn-primary { background-color: #F28D35; color: #FFFFFF; }
+.btn-primary:hover { background-color: #D96B0B; }
+.btn-outline { background-color: transparent; color: #FFFFFF; }
+.btn-outline:hover { background-color: #F28D35; }
+.section-title { text-align: center; color: #0E6375; font-size: 1.7rem; margin-bottom: 20px; }
+.sub-title { color: #1589A1; margin: 15px 0 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 25px; }
+.card, .box {
   background-color: #FFFFFF;
   padding: 20px;
   border-radius: 14px;
   border: 1px solid #DDE8EB;
   border-top: 4px solid #1589A1;
 }
-
-.box {
-  margin-bottom: 20px;
-}
-
-.card h3 {
-  color: #1589A1;
-  margin-bottom: 8px;
-}
-
-/* حالات الروابط بترتيب LVHA (المحاضرة 4) */
-.card a:link,
-.steps-list a:link {
-  color: #0E6375;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.card a:visited,
-.steps-list a:visited {
-  color: #1589A1;
-}
-
-.card a:hover,
-.steps-list a:hover {
-  color: #F28D35;
-  text-decoration: underline;
-}
-
-.card a:active,
-.steps-list a:active {
-  color: #D96B0B;
-}
-
-.price {
-  display: inline-block;
-  margin-top: 10px;
-  background-color: #FFF3E6;
-  color: #D96B0B;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-weight: 800;
-}
-
-/* تنسيق القوائم */
-.features-list,
-.steps-list {
-  padding-right: 22px;
-}
-
-.features-list li,
-.steps-list li {
-  margin-bottom: 6px;
-}
-
-/* تنسيق الجدول (المحاضرة 4) */
-.menu-table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: right;
-}
-
-.menu-table th,
-.menu-table td {
-  border: 1px solid #CFE0E4;
-  padding: 10px 12px;
-}
-
-.menu-table th {
-  background-color: #1589A1;
-  color: #FFFFFF;
-}
-
-.menu-table tbody tr:nth-child(even) {
-  background-color: #F5F9FA;
-}
-
-.table-note {
-  text-align: center;
-  font-weight: 700;
-  color: #0E6375;
-  background-color: #E3F6FA;
-}
-
-/* تنسيق النموذج (المحاضرة 3 و5) */
-.form {
-  display: grid;
-  gap: 14px;
-  max-width: 550px;
-  margin: 20px auto;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.form-group label {
-  font-weight: 700;
-  color: #0E6375;
-}
-
-.form input,
-.form select {
-  padding: 10px 12px;
-  border: 1px solid #CFE0E4;
-  border-radius: 10px;
-  font-size: 1rem;
-  background-color: #FFFFFF;
-}
-
-.confirm {
-  background-color: #E3F6FA;
-  border: 2px solid #1589A1;
-  color: #0E6375;
-  padding: 18px;
-  border-radius: 14px;
-  text-align: center;
-  max-width: 550px;
-  margin: 15px auto;
-}
-
-.hidden {
-  display: none;
-}
-
-footer {
-  background-color: #0E6375;
-  color: #FFFFFF;
-  text-align: center;
-  padding: 16px;
-  margin-top: 40px;
-}
+.box { margin-bottom: 20px; }
+.card h3 { color: #1589A1; margin-bottom: 8px; }
+.card a:link, .list a:link { color: #0E6375; font-weight: 700; text-decoration: none; }
+.card a:visited, .list a:visited { color: #1589A1; }
+.card a:hover, .list a:hover { color: #F28D35; text-decoration: underline; }
+.card a:active, .list a:active { color: #D96B0B; }
+.price { display: inline-block; margin-top: 10px; background-color: #FFF3E6; color: #D96B0B; padding: 4px 12px; border-radius: 20px; font-weight: 800; }
+.list { padding-right: 22px; }
+.list li { margin-bottom: 6px; }
+.menu-table { width: 100%; border-collapse: collapse; text-align: right; }
+.menu-table th, .menu-table td { border: 1px solid #CFE0E4; padding: 10px 12px; }
+.menu-table th { background-color: #1589A1; color: #FFFFFF; }
+.menu-table tbody tr:nth-child(even) { background-color: #F5F9FA; }
+.table-note { text-align: center; font-weight: 700; color: #0E6375; background-color: #E3F6FA; }
+.form { display: grid; gap: 14px; max-width: 550px; margin: 20px auto; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group label { font-weight: 700; color: #0E6375; }
+.form input, .form select { padding: 10px 12px; border: 1px solid #CFE0E4; border-radius: 10px; font-size: 1rem; background-color: #FFFFFF; }
+.confirm { background-color: #E3F6FA; border: 2px solid #1589A1; color: #0E6375; padding: 18px; border-radius: 14px; text-align: center; max-width: 550px; margin: 15px auto; }
+footer { background-color: #0E6375; color: #FFFFFF; text-align: center; padding: 16px; margin-top: 40px; }
